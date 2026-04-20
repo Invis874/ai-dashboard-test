@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Secrets
+.env
+.env.local
+.env.*.local
+
+# Telegram bot session
+bot_session.session
+*.session
+
+# Logs and data
+last_order_id.txt
+*.log
+debug_*.json
+retailcrm_response_page_*.json
+
+# Vercel
+.vercel
+
+# OS
+.DS_Store
+Thumbs.db
